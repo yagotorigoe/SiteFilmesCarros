@@ -1,0 +1,146 @@
+        /* Estilos Globais */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* [Requisito 2: header] */
+        header {
+            background-color: #e31b23; /* Vermelho McQueen */
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 5px solid #f9cc1f; /* Amarelo Copa Pistão */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        /* [Requisito 2: nav] */
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+
+        nav a:hover {
+            color: #f9cc1f; /* Efeito hover amarelo */
+        }
+
+        /* [Requisito 2: main único] */
+        main {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 3fr 1fr; /* Layout de 2 colunas */
+            gap: 30px;
+        }
+
+        /* [Requisito 2 & 3: Sections] */
+        section {
+            margin-bottom: 40px;
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* [Requisito 4: Hierarquia h2] */
+        section h2 {
+            color: #e31b23;
+            border-bottom: 3px solid #f9cc1f;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        /* [Requisito 4: Hierarquia h3] */
+        section h3 {
+            color: #d89613; /* Amarelo ouro */
+            margin-top: 25px;
+        }
+
+        /* [Requisito 6: Imagem centralizada e responsiva] */
+        .poster-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            border: 4px solid #f9cc1f;
+        }
+
+        /* [Requisito 5: Lista ul] */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li strong {
+            color: #e31b23;
+        }
+
+        /* [Requisito 7: Links externos] */
+        a[target="_blank"] {
+            color: #e31b23;
+            font-weight: bold;
+        }
+
+        a[target="_blank"]:hover {
+            text-decoration: underline;
+        }
+
+        /* [Requisito 2: aside] */
+        aside {
+            background-color: #333;
+            color: #f9cc1f;
+            padding: 20px;
+            border-radius: 8px;
+            height: fit-content;
+            font-style: italic;
+        }
+
+        aside h2 {
+            margin-top: 0;
+            color: #f9cc1f;
+            text-align: center;
+        }
+
+        /* [Requisito 2: footer] */
+        footer {
+            background-color: #e31b23;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+            margin-top: 50px;
+            border-top: 5px solid #f9cc1f;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
